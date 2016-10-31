@@ -1,16 +1,19 @@
 Excel:
-* Pro:
-** Powerful and familiar tool for editing and manipulating content
-** Supports 
-* Con:
-** Proprietary 
-** Have to be careful with importing data from other formats\
-** Auto formatting
-** High resource usage
+* Pro:  
+  * Powerful and familiar tool for editing and manipulating content  
+  * Supports  
+* Con:  
+  * Proprietary  
+  * Have to be careful with importing data from other formats\
+  * Auto formatting
+  * High resource usage
+  * Cannot version control as easily, since it is 'binary' not text 
 
 
 CSV:
-* Pro:
-** Non-proprietary format
+* Pro:  
+  * Non-proprietary format
+  * can be
+  * Easier to version control, as can be seen rendered on GitHub, can be diffed (including [GUI diffs](https://github.com/theodi/test-data/commit/9f391e6e35963b96aa0eed56c20ccd70f326e1f7) 
 * Con:
-** Does not support "select a header" or value validation
+  * Does not support "select a header" or value validation
