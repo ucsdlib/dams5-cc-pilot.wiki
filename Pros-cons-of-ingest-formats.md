@@ -13,7 +13,8 @@ Excel:
 CSV:
 * Pro:  
   * Non-proprietary format
-  * can be
+  * Existing Ruby libraries for csv are robust
+  * Can be exported from Excel and Google Sheets very cleanly
   * Easier to version control, as can be seen rendered on GitHub, can be diffed (including [GUI diffs](https://github.com/theodi/test-data/commit/9f391e6e35963b96aa0eed56c20ccd70f326e1f7) 
 * Con:
   * Does not support "select a header" or value validation
