@@ -5,7 +5,8 @@ Excel:
   * Supports "select a header" or value validation
 * Con:  
   * Proprietary, sort of. https://msdn.microsoft.com/en-us/openspecifications/
-  * Have to be careful with importing data from other formats\
+  * ITD would have to adapt the tool to support Excel instead of csv
+  * Have to be careful with importing data from other formats
   * Auto formatting
   * High resource usage
   * Cannot version control as easily, since it is 'binary' not text 
