@@ -1,9 +1,10 @@
 Excel:
 * Pro:  
-  * Powerful and familiar tool for editing and manipulating content  
-  * Supports  
+  * Powerful and familiar tool for editing and manipulating content
+  * Doesn't have to be converted or exported as something else, it just is what is is
+  * Supports "select a header" or value validation
 * Con:  
-  * Proprietary  
+  * Proprietary, sort of. https://msdn.microsoft.com/en-us/openspecifications/
   * Have to be careful with importing data from other formats\
   * Auto formatting
   * High resource usage
@@ -18,3 +19,4 @@ CSV:
   * Easier to version control, as can be seen rendered on GitHub, can be diffed (including [GUI diffs](https://github.com/theodi/test-data/commit/9f391e6e35963b96aa0eed56c20ccd70f326e1f7) 
 * Con:
   * Does not support "select a header" or value validation
+  * Adds steps to view/edit.  Viewing will probably be done in a spreadsheet which means importing and setting encoding rather than just clicking to open.
