@@ -15,8 +15,8 @@ CSV:
 * Pro:  
   * Non-proprietary format
   * Existing Ruby libraries for csv are robust
-  * Can be exported from Excel and Google Sheets very cleanly
+  * Can be exported from an Excel sheet and Google Sheets very cleanly (as long as you don't use Excel to export)
   * Easier to version control, as can be seen rendered on GitHub, can be diffed (including [GUI diffs](https://github.com/theodi/test-data/commit/9f391e6e35963b96aa0eed56c20ccd70f326e1f7) 
 * Con:
-  * Does not support "select a header" or value validation
+  * Does not support "select a header" or value validation (we can work on the validation bit)
   * Adds steps to view/edit.  Viewing will probably be done in a spreadsheet which means importing and setting encoding rather than just clicking to open.
